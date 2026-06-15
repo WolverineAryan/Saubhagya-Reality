@@ -143,7 +143,7 @@ function ContactFormContent() {
             </p>
           </div>
           <a
-            href="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&q=80&w=1200"
+            href="/images/hero_estate_commercial.png"
             download="Saubhagya_Corporate_Kit.png"
             className="inline-flex items-center gap-1.5 px-3 py-2 bg-brand-primary text-white hover:bg-brand-accent hover:text-brand-primary text-[10px] font-bold uppercase tracking-wider rounded-lg shadow-sm transition-colors duration-200"
           >
@@ -567,7 +567,7 @@ export default function ContactPage() {
         <div className="absolute inset-0 z-0 opacity-95">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&q=80&w=1200"
+            src="/images/office_workspace.png"
             alt="Saubhagya main building facade"
             className="w-full h-full object-cover"
           />

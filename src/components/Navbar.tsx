@@ -36,6 +36,7 @@ export default function Navbar() {
   const navLinks = [
     { name: "Home", href: "/" },
     { name: "About", href: "/about" },
+    { name: "Services", href: "/services" },
     { name: "Achievements", href: "/achievements" },
     { name: "Projects", href: "/projects" },
     { name: "Why Us", href: "/why-us" },
@@ -55,11 +56,18 @@ export default function Navbar() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center group">
-            <div className="bg-white  border-brand-accent/25 px-3.5 py-1.5 rounded-xl flex items-center justify-center  transition-all duration-300 group-hover:border-brand-accent/50 group-hover:shadow-brand-accent/15">
+            <div className="bg-white  border-brand-accent/20 px-3 py-1.5 rounded-xl flex items-center gap-2.5 transition-all duration-300 group-hover:border-brand-accent/40 group-hover:shadow-lg group-hover:shadow-brand-accent/5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/logoo.png"
-                alt="Swabhagya Reality Logo"
+                src="/images/logo1.png"
+                alt="Swabhagya Reality Logo Icon"
+                className="h-9 w-auto object-contain transition-all duration-300 group-hover:scale-103"
+              />
+              <div className="h-6 w-[1px] " />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/logo2.png"
+                alt="Swabhagya Reality Logo Text"
                 className="h-9 w-auto object-contain transition-all duration-300 group-hover:scale-103"
               />
             </div>

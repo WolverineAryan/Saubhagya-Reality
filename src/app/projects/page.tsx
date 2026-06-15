@@ -28,10 +28,10 @@ import ProjectModal, { Project } from "@/components/ProjectModal";
 
 // Cutout Showcase data helper
 const cutoutProjects = [
-  { name: "Saubhagya Royal", image: "https://images.unsplash.com/photo-1582037928769-181f2644ecb7?auto=format&fit=crop&q=80&w=1200" },
-  { name: "Saubhagya Signature", image: "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&q=80&w=1200" },
-  { name: "Saubhagya Imperial", image: "https://images.unsplash.com/photo-1512915423552-ed8645b67e4c?auto=format&fit=crop&q=80&w=1200" },
-  { name: "Saubhagya Elite", image: "https://images.unsplash.com/photo-1580587767556-788f1d94b116?auto=format&fit=crop&q=80&w=800" }
+  { name: "Saubhagya Royal", image: "/images/project_royal_1.png" },
+  { name: "Saubhagya Signature", image: "/images/project_signature_1.png" },
+  { name: "Saubhagya Imperial", image: "/images/project_imperial_1.png" },
+  { name: "Saubhagya Elite", image: "/images/project_elite_1.png" }
 ];
 
 // Motion variants for staggered entry from left to right
@@ -157,24 +157,24 @@ const galleryCategories = [
 
 const galleryImages: Record<string, Array<{ url: string; title: string; desc: string }>> = {
   exterior: [
-    { url: "https://images.unsplash.com/photo-1527689368864-3a821dbccc34?auto=format&fit=crop&q=80&w=800", title: "Corporate Heights Facade", desc: "Monolithic concrete structure showcasing double-glazed energy saving glass facades." },
-    { url: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80&w=800", title: "Commercial Plaza Exterior", desc: "Direct road high-visibility front elevation with column-free modular storefronts." },
-    { url: "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&q=80&w=800", title: "Premium Residential Villa", desc: "Modern architectural lines blending wood-texture details with sleek concrete boundaries." }
+    { url: "/images/project_corporate_hub_1.png", title: "Corporate Heights Facade", desc: "Monolithic concrete structure showcasing double-glazed energy saving glass facades." },
+    { url: "/images/project_business_park_1.png", title: "Commercial Plaza Exterior", desc: "Direct road high-visibility front elevation with column-free modular storefronts." },
+    { url: "/images/project_villas_1.png", title: "Premium Residential Villa", desc: "Modern architectural lines blending wood-texture details with sleek concrete boundaries." }
   ],
   lobby: [
-    { url: "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=800", title: "Double-Height Grand Lobby", desc: "Plush reception desk under custom ambient lighting layouts, offering direct visitor access." },
-    { url: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&q=80&w=800", title: "Sleek Concierge Arch", desc: "Premium marble cladding on structural pillars, creating a professional first impression." },
-    { url: "https://images.unsplash.com/photo-1568992687947-868a62a9f521?auto=format&fit=crop&q=80&w=800", title: "Plush Executive Lounge", desc: "Comfortable seating sections designed for short client discussions and visitor relaxation." }
+    { url: "/images/lobby_grand.png", title: "Double-Height Grand Lobby", desc: "Plush reception desk under custom ambient lighting layouts, offering direct visitor access." },
+    { url: "/images/office_workspace.png", title: "Sleek Concierge Arch", desc: "Premium marble cladding on structural pillars, creating a professional first impression." },
+    { url: "/images/corporate_office.png", title: "Plush Executive Lounge", desc: "Comfortable seating sections designed for short client discussions and visitor relaxation." }
   ],
   amenities: [
-    { url: "https://images.unsplash.com/photo-1572248525483-dbf26795f5cc?auto=format&fit=crop&q=80&w=800", title: "Infinity Sky Pool", desc: "Rooftop panoramic swimming grids overlooking Nashik's central green corridors." },
-    { url: "https://images.unsplash.com/photo-1449034446853-66c86144b0ad?auto=format&fit=crop&q=80&w=800", title: "Multi-Cuisine Skydeck", desc: "Premium open-air dining section optimized for corporate events and evening relaxation." },
-    { url: "https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&q=80&w=800", title: "Zen Garden & Yoga Deck", desc: "Oxygen-enriched landscaping with dedicated paths and biometric-secured pathways." }
+    { url: "/images/pool_sky.png", title: "Infinity Sky Pool", desc: "Rooftop panoramic swimming grids overlooking Nashik's central green corridors." },
+    { url: "/images/living_room_modern.png", title: "Multi-Cuisine Skydeck", desc: "Premium open-air dining section optimized for corporate events and evening relaxation." },
+    { url: "/images/garden_yoga.png", title: "Zen Garden & Yoga Deck", desc: "Oxygen-enriched landscaping with dedicated paths and biometric-secured pathways." }
   ],
   interiors: [
-    { url: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&q=80&w=800", title: "Panoramic Living Room", desc: "Floor-to-ceiling glass layout panels integrating natural daylighting into standard family units." },
-    { url: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&q=80&w=800", title: "Master Bedroom Suite", desc: "Spacious master layout with walk-in closet configurations and private attached deck." },
-    { url: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&q=80&w=800", title: "Bespoke Modular Kitchen", desc: "Equipped with built-in exhaust systems, granite counters, and ample utility storage." }
+    { url: "/images/living_room_modern.png", title: "Panoramic Living Room", desc: "Floor-to-ceiling glass layout panels integrating natural daylighting into standard family units." },
+    { url: "/images/bedroom_luxury.png", title: "Master Bedroom Suite", desc: "Spacious master layout with walk-in closet configurations and private attached deck." },
+    { url: "/images/kitchen_modular.png", title: "Bespoke Modular Kitchen", desc: "Equipped with built-in exhaust systems, granite counters, and ample utility storage." }
   ]
 };
 
@@ -235,7 +235,7 @@ export default function ProjectsPage() {
         <div className="absolute inset-0 opacity-95 z-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?auto=format&fit=crop&q=80&w=1200"
+            src="/images/hero_estate_heights.png"
             alt="Corporate Project Hero"
             className="w-full h-full object-cover"
           />
@@ -281,9 +281,9 @@ export default function ProjectsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16 space-y-3">
             <span className="text-xs font-bold uppercase tracking-widest text-brand-accent">Physical Portfolio</span>
-            <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-brand-primary">Architectural Landmark Cutouts</h2>
+            <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-brand-primary">Architectural Landmark</h2>
             <p className="text-slate-500 text-sm max-w-xl mx-auto font-light">
-              A physical showcase of Nashik&apos;s premier developments. Hover over any building cutout to see its architectural height expand.
+              Nashik&apos;s premier developments.
             </p>
           </div>
 
@@ -349,7 +349,7 @@ export default function ProjectsPage() {
           
           <div className="flex gap-6 w-max shrink-0 pr-6 animate-marquee-loop">
             {[...MOCK_PROJECTS, ...MOCK_PROJECTS].map((project, index) => {
-              const imageSrc = project.images.length > 0 ? project.images[0] : "https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?auto=format&fit=crop&q=80&w=800";
+              const imageSrc = project.images.length > 0 ? project.images[0] : "/images/project_royal_1.png";
               return (
                 <div
                   key={index}
@@ -420,7 +420,7 @@ export default function ProjectsPage() {
             </div>
 
             <a
-              href="https://images.unsplash.com/photo-1531834685988-2518e0f748f3?auto=format&fit=crop&q=80&w=1200"
+              href="/images/project_signature_1.png"
               download="Saubhagya_Portfolio_Brochure.png"
               className="inline-flex items-center gap-2 px-5 py-3 rounded-lg border border-slate-355 text-slate-700 hover:bg-slate-50 text-xs font-bold uppercase tracking-wider shadow-sm font-semibold"
             >
@@ -479,7 +479,7 @@ export default function ProjectsPage() {
                             </div>
                           </div>
 
-                          <p className="text-slate-400 text-xs sm:text-sm font-light leading-relaxed">
+                          <p className="text-white text-xs sm:text-sm font-light leading-relaxed">
                             {project.description.slice(0, 140)}...
                           </p>
                         </div>
@@ -535,7 +535,7 @@ export default function ProjectsPage() {
                                 <span>{project.location}</span>
                               </div>
                             </div>
-                            <p className="text-slate-350 text-xs sm:text-sm font-light leading-relaxed line-clamp-2">
+                            <p className="text-xs text-white line-clamp-2">
                               {project.description}
                             </p>
                             
@@ -723,7 +723,7 @@ export default function ProjectsPage() {
                   <div className="lg:w-1/2 h-[300px] sm:h-[400px] lg:h-full relative overflow-hidden bg-slate-100 shrink-0">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src={ongoingProjects[activeOngoingIdx].images[0] || "https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&q=80&w=1200"}
+                      src={ongoingProjects[activeOngoingIdx].images[0] || "/images/project_elite_1.png"}
                       alt={ongoingProjects[activeOngoingIdx].name}
                       className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700"
                     />
@@ -782,7 +782,7 @@ export default function ProjectsPage() {
                         </Link>
                         
                         <a
-                          href={ongoingProjects[activeOngoingIdx].images[0] || "https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&q=80&w=1200"}
+                          href={ongoingProjects[activeOngoingIdx].images[0] || "/images/project_elite_1.png"}
                           download={`${ongoingProjects[activeOngoingIdx].name.replace(/\s+/g, "_")}_Brochure.png`}
                           onClick={(e) => e.stopPropagation()}
                           className="px-6 py-3.5 border border-slate-355 text-slate-700 hover:bg-slate-100 font-bold text-xs uppercase tracking-wider rounded-lg flex items-center gap-2 bg-white shadow-sm"
@@ -944,7 +944,7 @@ export default function ProjectsPage() {
                       Book Site Visit
                     </Link>
                     <a
-                      href="https://images.unsplash.com/photo-1503387837-b154d5074bd2?auto=format&fit=crop&q=80&w=1200"
+                      href="/images/project_aurum_1.png"
                       download="Saubhagya_Layout_Specifications.png"
                       className="px-6 py-3 border border-slate-350 text-slate-700 hover:bg-slate-50 font-bold text-xs uppercase tracking-wider rounded-lg bg-white"
                     >

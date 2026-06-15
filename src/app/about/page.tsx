@@ -10,9 +10,9 @@ export default function AboutPage() {
   const [activeEmployeeIdx, setActiveEmployeeIdx] = useState(0);
   const detailedEmployees = [
     {
-      name: "Priya Thormise",
+      name: "Priya Shinde",
       role: "Chief Architectural Officer",
-      image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800",
+      image: "/images/team_priya.png",
       education: "Sir J.J. School of Architecture, Mumbai",
       experience: "12+ Years in Luxury Design",
       projects: ["Saubhagya Royal (Nashik)", "Saubhagya Imperial (Gangapur Road)"],
@@ -21,9 +21,9 @@ export default function AboutPage() {
       bio: "Priya spearheads all layout designs, facade aesthetics, and landscape integrations. She blends global design trends with Nashik's local wind and sun path sustainability guidelines."
     },
     {
-      name: "Amit Deshmukh",
+      name: "Amit Joshi",
       role: "Director of Civil Engineering",
-      image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=800",
+      image: "/images/team_amit.png",
       education: "M.Tech in Structural Engineering, VJTI Mumbai",
       experience: "18+ Years in Heavy Construction",
       projects: ["Saubhagya Signature (Pathardi Phata)", "Saubhagya Corporate Hub (Mumbai Naka)"],
@@ -32,20 +32,20 @@ export default function AboutPage() {
       bio: "Amit monitors construction quality control pipelines. He ensures concrete mix audits, monolithic casting timelines, and steel reinforcement safety codes conform strictly to national benchmarks."
     },
     {
-      name: "Vikram Rane",
-      role: "VP - Corporate Sales & Relations",
-      image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=800",
+      name: "Vikram Kulkarni",
+      role: "VP - Finance, Leasing & Relations",
+      image: "/images/team_vikram.png",
       education: "MBA in Real Estate & Finance, Symbiosis Pune",
       experience: "14+ Years in Legal Conveyance",
-      projects: ["All Flagship Commercial Leases", "MahaRERA Corporate Filings"],
-      focus: "MahaRERA clear-title compliance, institutional bank pre-approvals, client relations.",
+      projects: ["All Flagship Commercial Leases", "Mortgage & Financing Pre-approvals", "Rental Management Systems"],
+      focus: "Bank pre-approvals, commercial leasing portfolios, rental/lease matching, RERA compliance.",
       quote: "Our customer relationships are built on clear titles, legal transparency, and timely possessions.",
-      bio: "Vikram coordinates land title clearances, customer bookings pipelines, pre-approvals from nationalized banks, and the legal documentation handover schedules."
+      bio: "Vikram spearheads our financing support program and corporate leasing division. He coordinates tie-ups with leading banks for home loans, handles commercial leasing portfolios, helps clients list properties for rent, and ensures smooth RERA compliance."
     },
     {
-      name: "Sanjay Mehta",
+      name: "Sanjay Deshpande",
       role: "Chief Project Officer",
-      image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=800",
+      image: "/images/team_sanjay.png",
       education: "B.E. in Civil Engineering, COEP Pune",
       experience: "20+ Years in Sourcing & Operations",
       projects: ["Saubhagya Royal", "Saubhagya Corporate Hub"],
@@ -54,9 +54,9 @@ export default function AboutPage() {
       bio: "Sanjay coordinates resource planning, raw material sourcing pipelines, and equipment leases, keeping our RERA possession schedules strictly ahead of deadlines."
     },
     {
-      name: "Nisha Kulkarni",
+      name: "Nisha Gadkari",
       role: "Head of Customer Relations",
-      image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=800",
+      image: "/images/team_nisha.png",
       education: "Masters in Corporate CRM, Mumbai University",
       experience: "10+ Years in Premium Relations",
       projects: ["Saubhagya Imperial", "Saubhagya Elite"],
@@ -97,7 +97,7 @@ export default function AboutPage() {
         <div className="absolute inset-0 z-0 opacity-95">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="https://images.unsplash.com/photo-1549818039-45d3c1ff9a5b?auto=format&fit=crop&q=80&w=800"
+            src="/images/about_story.png"
             alt="Saubhagya Corporate Office"
             className="w-full h-full object-cover"
           />
@@ -123,7 +123,7 @@ export default function AboutPage() {
               Saubhagya Reality
             </h1>
             <p className="text-slate-100 text-base sm:text-lg max-w-xl font-medium leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.95)]">
-              A legacy of structural trust and architectural innovation in Nashik.
+              Your one-stop real estate ecosystem: from building and financing to leasing and rentals.
             </p>
           </motion.div>
         </div>
@@ -192,7 +192,7 @@ export default function AboutPage() {
                 </div>
                 <p>{TEAM_MEMBERS.director.bio}</p>
                 <p>
-                  <strong>Relation & Focus:</strong> Mr. Rajesh Thormise believes that trust is built on clear communication. He has established strict corporate governance practices within the company, ensuring all projects have clear titles, are certified by structural engineering firms, and are delivered exactly on schedule.
+                  <strong>Relation & Focus:</strong> Mr. Rajesh Patil believes that trust is built on clear communication. He has established strict corporate governance practices within the company, ensuring all projects have clear titles, are certified by structural engineering firms, and are delivered exactly on schedule.
                 </p>
               </div>
 
@@ -206,7 +206,7 @@ export default function AboutPage() {
                   Book Private Site Visit
                 </Link>
                 <a
-                  href="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&q=80&w=1200"
+                  href="/images/hero_estate_heights.png"
                   download="Saubhagya_Corporate_Profile.png"
                   className="inline-flex items-center gap-2 px-6 py-3.5 border border-slate-355 text-slate-755 hover:bg-slate-50 text-xs font-bold uppercase tracking-wider rounded-lg bg-white shadow-sm font-semibold"
                 >
@@ -309,7 +309,7 @@ export default function AboutPage() {
               <div className="col-span-12 relative rounded-2xl overflow-hidden shadow-xl h-[300px] group border-4 border-white">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&q=80&w=800"
+                  src="/images/image5.jpg"
                   alt="Saubhagya luxury residential suites towers"
                   className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700"
                 />
@@ -322,7 +322,7 @@ export default function AboutPage() {
               <div className="col-span-6 relative rounded-2xl overflow-hidden shadow-lg h-[340px] group border-4 border-white">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://images.unsplash.com/photo-1592595896551-12b371d546d5?auto=format&fit=crop&q=80&w=800"
+                  src="/images/image6.jpg"
                   alt="Bespoke luxury villa properties"
                   className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700"
                 />
@@ -335,7 +335,7 @@ export default function AboutPage() {
               <div className="col-span-6 relative rounded-2xl overflow-hidden shadow-lg h-[340px] mt-4 group border-4 border-white">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=800"
+                  src="/images/image7.jpg"
                   alt="Grade-A corporate office lobby layouts"
                   className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700"
                 />
@@ -348,7 +348,7 @@ export default function AboutPage() {
               <div className="col-span-12 relative rounded-2xl overflow-hidden shadow-lg h-[200px] group border-4 border-white">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&q=80&w=800"
+                  src="/images/image8.jpg"
                   alt="Monolithic concrete casting blueprint"
                   className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700"
                 />

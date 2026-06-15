@@ -2,12 +2,85 @@ import React from "react";
 import Link from "next/link";
 import { Phone, Mail, MapPin, Clock, ArrowRight, Download } from "lucide-react";
 
+const FacebookIcon = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    {...props}
+  >
+    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+  </svg>
+);
+
+const InstagramIcon = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    {...props}
+  >
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+  </svg>
+);
+
+const LinkedinIcon = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    {...props}
+  >
+    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+    <rect x="2" y="9" width="4" height="12" />
+    <circle cx="4" cy="4" r="2" />
+  </svg>
+);
+
+const TwitterIcon = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    {...props}
+  >
+    <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+  </svg>
+);
+
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   const quickLinks = [
     { name: "Home", href: "/" },
     { name: "About Us", href: "/about" },
+    { name: "Ecosystem Services", href: "/services" },
     { name: "Our Achievements", href: "/achievements" },
     { name: "Properties & Projects", href: "/projects" },
     { name: "Why Choose Us", href: "/why-us" },
@@ -56,12 +129,21 @@ export default function Footer() {
           {/* Company Brief */}
           <div className="space-y-6">
             <Link href="/" className="flex items-center group">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/images/logoo.png"
-                alt="Swabhagya Reality Logo"
-                className="h-11 w-auto object-contain transition-transform duration-300 group-hover:scale-102"
-              />
+              <div className="bg-white border border-brand-accent/20 px-3 py-1.5 rounded-xl flex items-center gap-2.5 transition-all duration-300 group-hover:border-brand-accent/40 group-hover:shadow-lg group-hover:shadow-brand-accent/5">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/logo1.png"
+                  alt="Swabhagya Reality Logo Icon"
+                  className="h-8 w-auto object-contain transition-all duration-300 group-hover:scale-103"
+                />
+                <div className="h-5 w-[1px] bg-slate-200" />
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/logo2.png"
+                  alt="Swabhagya Reality Logo Text"
+                  className="h-8 w-auto object-contain transition-all duration-300 group-hover:scale-103"
+                />
+              </div>
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed">
               Swabhagya Reality is Nashik&apos;s premier real estate developer. We build corporate infrastructures, residential landmarks, and commercial ecosystems engineered for generational growth.
@@ -77,17 +159,26 @@ export default function Footer() {
               </a>
             </div>
             <div className="flex gap-4">
-              {["facebook", "instagram", "linkedin", "twitter"].map((social) => (
-                <a
-                  key={social}
-                  href={`https://${social}.com`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-9 h-9 rounded-full bg-slate-900 hover:bg-brand-accent hover:text-brand-primary flex items-center justify-center transition-colors text-slate-400 text-sm capitalize"
-                >
-                  {social[0]}
-                </a>
-              ))}
+              {[
+                { name: "facebook", icon: FacebookIcon },
+                { name: "instagram", icon: InstagramIcon },
+                { name: "linkedin", icon: LinkedinIcon },
+                { name: "twitter", icon: TwitterIcon }
+              ].map((social) => {
+                const IconComponent = social.icon;
+                return (
+                  <a
+                    key={social.name}
+                    href={`https://${social.name}.com`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-9 h-9 rounded-full bg-slate-900 hover:bg-brand-accent hover:text-brand-primary flex items-center justify-center transition-colors text-slate-400 group"
+                    aria-label={social.name}
+                  >
+                    <IconComponent className="h-4 w-4" />
+                  </a>
+                );
+              })}
             </div>
           </div>
 

@@ -8,8 +8,8 @@ export const MOCK_PROJECTS: Project[] = [
     category: "Ongoing",
     description: "Swabhagya Royal stands as the ultimate benchmark of architectural luxury and structural engineering on College Road. Offering ultra-premium 4 BHK residential suites, this high-rise monument integrates monolithic concrete structures built using advanced MIVAN aluminum formwork. Designed for the discerning corporate class, Swabhagya Royal features double-height entrance lobbies, private elevator access, panoramic glass facades, sky pools, and private fitness lounges. The project is fully compliant with modern earthquake resistance codes and incorporates solar grids for common utility areas. Every residential suite is optimized for natural daylighting, high-altitude ventilation, and Vastu compliance, providing an unmatched sanctuary in the heart of Nashik's premium residential corridor.",
     images: [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800"
+      "/images/project_royal_1.png",
+      "/images/bedroom_luxury.png"
     ],
     price: "₹2.25 Cr - ₹3.80 Cr",
     area: "3,200 - 4,500 Sq. Ft.",
@@ -33,8 +33,8 @@ export const MOCK_PROJECTS: Project[] = [
     category: "Ongoing",
     description: "A commercial masterpiece designed to serve as the new commercial center of Nashik. Located at the crucial intersection of Pathardi Phata with direct highway access, Swabhagya Signature offers Grade-A office spaces, premium retail galleries, and custom corporate showrooms. The building features a triple-glazed unitized glass facade for thermal control and sound isolation, reducing HVAC energy consumption by 30%. With high-capacity destination-control elevators, 100% DG power backup, multi-level underground parking spaces, and an advanced Building Management System, it is built to support multinational corporations, consulting firms, and modern retail brands looking for premium visibility and premium infrastructure.",
     images: [
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800"
+      "/images/project_signature_1.png",
+      "/images/office_workspace.png"
     ],
     price: "₹85 Lakh - ₹4.50 Cr",
     area: "1,200 - 15,000 Sq. Ft.",
@@ -58,8 +58,8 @@ export const MOCK_PROJECTS: Project[] = [
     category: "Residential",
     description: "Completed to exceptional standards, Swabhagya Imperial is a landmark gated community on Gangapur Road. It features 3 BHK premium apartments, combining luxury finishings with practical family amenities. Completed using premium composite materials, the structure boasts high seismic resilience, top-tier water management, and extensive solar energy panels. Residents enjoy manicured central parks, children's safe play zones, a fully loaded community center, and immediate proximity to the finest educational academies, medical facilities, and retail centers in Nashik, making it one of the most sought-after residential developments in the region.",
     images: [
-      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800"
+      "/images/project_imperial_1.png",
+      "/images/living_room_modern.png"
     ],
     price: "₹1.45 Cr onwards (Ready to Move)",
     area: "1,850 - 2,400 Sq. Ft.",
@@ -81,10 +81,10 @@ export const MOCK_PROJECTS: Project[] = [
     name: "Swabhagya Corporate Hub",
     location: "Mumbai Naka, Central Nashik",
     category: "Commercial",
-    description: "Located at the central transit node of Mumbai Naka, Swabhagya Corporate Hub is an operational commercial center housing nationalized banks, corporate IT hubs, and financial institutions. Designed with massive structural spans to support column-free office layouts, this high-density complex integrates advanced double-walled glass facades, central ducting systems, and a professional estate maintenance protocol, ensuring absolute ease of operation for growing enterprises.",
+    description: "Located at the central transit node of Mumbai Naka, Swabhagya Corporate Hub is an operational commercial center housing nationalized banks, corporate IT hubs, and financial institutions. Offering premium corporate leasing, commercial office rentals, and comprehensive property management, the complex integrates column-free office structures, advanced double-walled glass facades, central ducting systems, and professional maintenance protocols.",
     images: [
-      "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&q=80&w=800"
+      "/images/project_corporate_hub_1.png",
+      "/images/corporate_office.png"
     ],
     price: "₹1.20 Cr - ₹5.00 Cr",
     area: "2,000 - 8,500 Sq. Ft.",
@@ -104,10 +104,10 @@ export const MOCK_PROJECTS: Project[] = [
     name: "Swabhagya Elite",
     location: "Indira Nagar, Near Expressway Link, Nashik",
     category: "Residential",
-    description: "Designed for premium family living, Swabhagya Elite in Indira Nagar offers spacious 2 & 3 BHK modern apartments. Built with Vastu compliance, cross-ventilation layout grids, and high-end sanitary fittings, the property combines affordability with modern premium quality. The community is strategically positioned close to the Nashik-Mumbai Expressway link, offering excellent transit convenience for corporate professionals while maintaining a quiet, clean, and secure neighborhood ecosystem.",
+    description: "Designed for premium family living and high-yield rentals, Swabhagya Elite in Indira Nagar offers spacious 2 & 3 BHK apartments. Featuring Vastu compliance, cross-ventilation layouts, and premium fittings, it is perfect for both self-occupancy and residential leasing. Strategically positioned close to the Nashik-Mumbai Expressway link, it offers high rental demand and convenience for corporate professionals.",
     images: [
-      "https://images.unsplash.com/photo-1512915922686-57c11dde9b6b?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=800"
+      "/images/project_elite_1.png",
+      "/images/kitchen_modular.png"
     ],
     price: "₹78 Lakh - ₹1.25 Cr",
     area: "1,100 - 1,650 Sq. Ft.",
@@ -129,8 +129,8 @@ export const MOCK_PROJECTS: Project[] = [
     category: "Ongoing",
     description: "A highly anticipated residential masterpiece offering automated smart condos in the heart of Govind Nagar. This high-rise tower is designed to feature ultra-modern architecture, high-altitude infinity pools, private screening theaters, and bespoke luxury amenities. It implements sustainable building practices, advanced steel-concrete frameworks, and high-end smart-home integrations. Foundations are actively being cast, offering premier pre-launch pricing advantages to early investors.",
     images: [
-      "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=800"
+      "/images/project_aurum_1.png",
+      "/images/pool_sky.png"
     ],
     price: "₹1.95 Cr - ₹3.20 Cr",
     area: "2,200 - 3,600 Sq. Ft.",
@@ -170,8 +170,8 @@ export const MOCK_PROJECTS: Project[] = [
     category: "Residential",
     description: "Offering high-end family residences at Nashik Road, Swabhagya Heights blends modern layouts with robust structural engineering. Ready to move in with complete occupancy certificate, this premium tower includes double-height lobbies, dedicated childrens play park, and top-tier security systems.",
     images: [
-      "https://images.unsplash.com/photo-1469022563428-aa04fef9f5a2?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&q=80&w=800"
+      "/images/project_heights_1.png",
+      "/images/lobby_grand.png"
     ],
     price: "₹65 Lakh - ₹1.10 Cr",
     area: "950 - 1,550 Sq. Ft.",
@@ -192,8 +192,8 @@ export const MOCK_PROJECTS: Project[] = [
     category: "Upcoming",
     description: "Projected to serve as Ambad's premier corporate address, Swabhagya Business Park is designed for modern manufacturing offices and logistics hubs. Planned with column-free floor plates, massive loading docks, double-walled soundproofing, and central HVAC ducting, it is Nashik's upcoming industrial business landmark.",
     images: [
-      "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1497366858526-0766cadbe8fa?auto=format&fit=crop&q=80&w=800"
+      "/images/project_business_park_1.png",
+      "/images/office_workspace.png"
     ],
     price: "₹55 Lakh - ₹2.50 Cr",
     area: "800 - 6,000 Sq. Ft.",
@@ -214,8 +214,8 @@ export const MOCK_PROJECTS: Project[] = [
     category: "Ongoing",
     description: "An exclusive enclave of luxury 4 & 5 BHK row villas at Gangapur Road Extension. Designed for super-premium family living, each villa boasts a private garden lawn, independent rooftop deck, custom smart automation controls, private home theater slots, and premium fittings.",
     images: [
-      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&q=80&w=800",
-      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=800"
+      "/images/project_villas_1.png",
+      "/images/garden_yoga.png"
     ],
     price: "₹3.20 Cr - ₹5.50 Cr",
     area: "3,500 - 5,800 Sq. Ft.",
@@ -252,30 +252,30 @@ export const MOCK_PROJECTS: Project[] = [
 
 export const TEAM_MEMBERS = {
   director: {
-    name: "Rajesh Thormise",
+    name: "Rajesh Patil",
     role: "Founder & Managing Director",
     image: "/images/director_rajesh.png",
-    bio: "With over 25 years of hands-on experience in the construction and real estate industry, Mr. Rajesh Thormise founded Swabhagya Reality with a clear vision: to introduce premium, corporate-grade structural engineering and aesthetic luxury to Nashik. Under his leadership, the company has successfully delivered over 50 projects, securing a reputation for absolute honesty, timely delivery, and structural innovation. He oversees the strategic growth, corporate governance, and land-acquisition pipelines of the firm.",
+    bio: "With over 25 years of hands-on experience in the construction and real estate industry, Mr. Rajesh Patil founded Swabhagya Reality with a clear vision: to introduce premium, corporate-grade structural engineering and aesthetic luxury to Nashik. Under his leadership, the company has successfully delivered over 50 projects, securing a reputation for absolute honesty, timely delivery, and structural innovation. He oversees the strategic growth, corporate governance, and land-acquisition pipelines of the firm.",
     relation: "Leading the company's vision and building relationships with clients and stakeholders."
   },
   employees: [
     {
-      name: "Priya Thormise",
+      name: "Aditi Shinde",
       role: "Chief Architectural Officer",
-      image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&q=80&w=400",
-      bio: "An alumnus of a top design institute, Priya spearheads all layout designs, facade aesthetics, and landscape integrations, blending modern global themes with local sustainability."
+      image: "/images/team_aditi.png",
+      bio: "An alumnus of a top design institute, Aditi spearheads all layout designs, facade aesthetics, and landscape integrations, blending modern global themes with local sustainability."
     },
     {
-      name: "Amit Deshmukh",
+      name: "Amit Joshi",
       role: "Director of Civil Engineering",
-      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400",
+      image: "/images/team_amit.png",
       bio: "With 18 years in heavy infrastructure, Amit monitors construction quality, MIVAN structures, concrete testing, and on-site occupational safety compliance."
     },
     {
-      name: "Vikram Rane",
-      role: "VP - Corporate Sales & Relations",
-      image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400",
-      bio: "Vikram coordinates customer relationship pipelines, corporate workspace rentals, land legalities, and custom bank loan tie-ups for home buyers."
+      name: "Vikram Kulkarni",
+      role: "VP - Finance, Leasing & Relations",
+      image: "/images/team_vikram.png",
+      bio: "Vikram coordinates our financing support program and corporate leasing division. He manages bank loan pre-approvals, coordinates commercial leasing agreements, and assists homeowners in renting out residential units."
     }
   ]
 };
@@ -285,31 +285,31 @@ export const MILESTONES = [
     year: "2005",
     title: "Inception & Core Values",
     desc: "Founded with a single residential building project in Nashik Road, setting the benchmark for local construction quality. Established our core values of transparency and quality.",
-    image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=800"
+    image: "/images/image7.jpg"
   },
   {
     year: "2010",
     title: "Commercial Expansion",
     desc: "Developed our first modern commercial block, introducing composite concrete-steel frameworks, high-capacity utility services, and flexible office layouts.",
-    image: "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&q=80&w=800"
+    image: "/images/image8.jpg"
   },
   {
     year: "2015",
     title: "1 Million Sq. Ft. Milestone",
     desc: "Crossed the milestone of 1 million sq. ft. of built area delivered across premium suburbs of Nashik, establishing ourselves as a leading name in real estate.",
-    image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800"
+    image: "/images/image1.png"
   },
   {
     year: "2020",
     title: "Smart Home Era Integration",
     desc: "Began integrating automated smart IoT controls and green solar grids in all residential developments. Focused on sustainable construction and energy efficiency.",
-    image: "https://images.unsplash.com/photo-1558089687-f282ffcbd1d5?auto=format&fit=crop&q=80&w=800"
+    image: "/images/image2.png"
   },
   {
     year: "2024",
     title: "Elite Real Estate Leader",
     desc: "Achieved the pinnacle of regional construction with architectural awards and quality compliance certifications.",
-    image: "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&q=80&w=800"
+    image: "/images/image4.png"
   }
 ];
 
@@ -320,7 +320,7 @@ export const AWARDS = [
     year: "2025",
     body: "Golden Brick Real Estate Awards",
     desc: "Recognized for consistent excellence, completing 50+ residential and commercial landmark projects ahead of RERA delivery schedules.",
-    image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&q=80&w=800",
+    image: "/images/image5.jpg",
     criteria: "Audit of 50+ project legal clearances, on-time client handovers, structural durability, and community satisfaction indexes.",
     projects: ["Swabhagya Royal", "Swabhagya Imperial", "Swabhagya Signature"],
     category: "corporate"
@@ -330,7 +330,7 @@ export const AWARDS = [
     year: "2024",
     body: "Maharashtra Developers Forum Council",
     desc: "Recognized for 100% litigation-free title report compliance and absolute transparency in client handovers.",
-    image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=800",
+    image: "/images/image6.jpg",
     criteria: "Inspection of clear 30-year search titles, escrow account management, and zero customer grievance files.",
     projects: ["Swabhagya Imperial", "Swabhagya Corporate Hub"],
     category: "corporate"
@@ -340,7 +340,7 @@ export const AWARDS = [
     year: "2023",
     body: "West India Real Estate Regulatory Congress",
     desc: "Awarded for perfect compliance with RERA timelines, ahead-of-schedule possessions, and clean public disclosures.",
-    image: "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&q=80&w=800",
+    image: "/images/image7.jpg",
     criteria: "Continuous active updates to public portals, escrow financial health audits, and fast delivery of occupancy certificates.",
     projects: ["Swabhagya Signature", "Swabhagya Royal"],
     category: "corporate"
@@ -352,7 +352,7 @@ export const AWARDS = [
     year: "2024",
     body: "Nashik Real Estate Excellence Guild",
     desc: "Awarded for exceptional architectural layouts and premium build quality at Swabhagya Royal.",
-    image: "https://images.unsplash.com/photo-1542362567-b07eac790acd?auto=format&fit=crop&q=80&w=800",
+    image: "/images/image8.jpg",
     criteria: "Design aesthetics, Monolithic MIVAN cast technology execution, high-end fitments, and premium safety ratings.",
     projects: ["Swabhagya Royal", "Swabhagya Elite"],
     category: "design"
@@ -362,7 +362,7 @@ export const AWARDS = [
     year: "2023",
     body: "Association of Interior Architects & Planners",
     desc: "Awarded for cross-ventilation layout grids and optimal daylight integrations across high-rise residential properties.",
-    image: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&q=80&w=800",
+    image: "/images/bedroom_luxury.png",
     criteria: "East-West sun path orientation, minimum 80% natural light coverage, and Vastu entry compliance grids.",
     projects: ["Swabhagya Elite", "Swabhagya Royal"],
     category: "design"
@@ -372,7 +372,7 @@ export const AWARDS = [
     year: "2022",
     body: "Maharashtra Architectural Council",
     desc: "Recognized for implementing wide panoramic skydecks and private elevator lounges at Swabhagya Imperial.",
-    image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&q=80&w=800",
+    image: "/images/living_room_modern.png",
     criteria: "Double-height balcony safety ratings, privacy engineering, and glass facade structural load calculations.",
     projects: ["Swabhagya Imperial", "Swabhagya Royal"],
     category: "design"
@@ -384,7 +384,7 @@ export const AWARDS = [
     year: "2023",
     body: "Maharashtra Commercial Developers Forum",
     desc: "Recognized for Swabhagya Corporate Hub's sustainable architectural design and fiber grid layout.",
-    image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&q=80&w=800",
+    image: "/images/office_workspace.png",
     criteria: "Integration of central VRF cooling, double-glazed facades for heat reduction, column-free office structures, and fiber optic loops.",
     projects: ["Swabhagya Corporate Hub", "Swabhagya Signature"],
     category: "commercial"
@@ -394,7 +394,7 @@ export const AWARDS = [
     year: "2024",
     body: "Commercial Realtors & Brokers Association",
     desc: "Awarded for setting corporate lease standards, parking efficiency, and main-road visibility at Swabhagya Signature.",
-    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&q=80&w=800",
+    image: "/images/corporate_office.png",
     criteria: "Pillarless floorplates, multi-level underground parking logistics, high-speed lift systems, and retail footfall layouts.",
     projects: ["Swabhagya Signature", "Swabhagya Corporate Hub"],
     category: "commercial"
@@ -404,7 +404,7 @@ export const AWARDS = [
     year: "2022",
     body: "West India Retail Forum",
     desc: "Recognized for attracting national retail brands and providing premium double-glazed high-visibility showrooms.",
-    image: "https://images.unsplash.com/photo-1567449303078-57ad995bd301?auto=format&fit=crop&q=80&w=800",
+    image: "/images/lobby_grand.png",
     criteria: "Frontage display safety, thermal load reduction, escalators safety configurations, and energy backup loops.",
     projects: ["Swabhagya Corporate Hub", "Swabhagya Signature"],
     category: "commercial"
@@ -416,7 +416,7 @@ export const AWARDS = [
     year: "2022",
     body: "Indian Infrastructure Association",
     desc: "Awarded for achieving 2 million safe, accident-free construction man-hours with advanced concrete practices.",
-    image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80&w=800",
+    image: "/images/project_business_park_1.png",
     criteria: "Zero-accident on-site safety records, third-party laboratory concrete strength testing, and compliance with seismic Zone III standards.",
     projects: ["Swabhagya Imperial", "Swabhagya Corporate Hub"],
     category: "engineering"
@@ -426,7 +426,7 @@ export const AWARDS = [
     year: "2023",
     body: "Structural Engineers Forum of India",
     desc: "Awarded for successful, zero-leak monolithic shear wall casting using MIVAN aluminum formwork.",
-    image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800",
+    image: "/images/project_royal_1.png",
     criteria: "Monolithic concrete slab and wall integration, pressure testing audits, and joint-free construction quality.",
     projects: ["Swabhagya Royal", "Swabhagya Signature"],
     category: "engineering"
@@ -436,7 +436,7 @@ export const AWARDS = [
     year: "2021",
     body: "National Civil Construction Guild",
     desc: "Recognized for integrating Zone III earthquake resistant engineering reinforcements across all high-rise towers.",
-    image: "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&q=80&w=800",
+    image: "/images/project_signature_1.png",
     criteria: "TATA Fe 550D TMT steel load analysis, shear wall structural engineering blueprints, and pressure limit approvals.",
     projects: ["Swabhagya Imperial", "Swabhagya Elite"],
     category: "engineering"
@@ -448,7 +448,7 @@ export const AWARDS = [
     year: "2021",
     body: "West India Green Energy Congress",
     desc: "Awarded for implementing massive solar power setups and greywater recycling systems.",
-    image: "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&q=80&w=800",
+    image: "/images/garden_yoga.png",
     criteria: "Reduction in common utility power consumption by 30%, greywater recycling for gardens, and eco-friendly landscaping.",
     projects: ["Swabhagya Imperial", "Swabhagya Elite"],
     category: "sustainability"
@@ -458,7 +458,7 @@ export const AWARDS = [
     year: "2022",
     body: "Green Buildings Council of India",
     desc: "Awarded for implementing organic waste converters and 100% greywater processing loops for landscape irrigation.",
-    image: "https://images.unsplash.com/photo-1518173946687-a4c8a383392e?auto=format&fit=crop&q=80&w=800",
+    image: "/images/pool_sky.png",
     criteria: "Water conservation of 40,000 liters/day, STP layout efficiency, and organic compost yield metrics.",
     projects: ["Swabhagya Royal", "Swabhagya Elite"],
     category: "sustainability"
@@ -468,7 +468,7 @@ export const AWARDS = [
     year: "2020",
     body: "West India Sustainable Energy Forum",
     desc: "Recognized for integrating 30 kW common solar grids that power all community lights and elevators.",
-    image: "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&q=80&w=800",
+    image: "/images/kitchen_modular.png",
     criteria: "Active grid metering, carbon emission offset logs, and reduction in common electricity costs.",
     projects: ["Swabhagya Imperial", "Swabhagya Corporate Hub"],
     category: "sustainability"
@@ -484,64 +484,64 @@ export const STATS = [
 
 export const TESTIMONIALS = [
   {
-    name: "Dr. Aniruddha Kulkarni",
+    name: "Dr. Sandeep Joshi",
     role: "Senior Cardiologist",
     text: "Buying my home at Swabhagya Imperial was the smoothest process. The construction quality is phenomenal, and they kept every promise regarding the garden amenities and timelines.",
-    image: "A"
-  },
-  {
-    name: "Meenakshi Shinde",
-    role: "MD, Shinde Logistics",
-    text: "Swabhagya Corporate Hub has been the perfect choice for our central office. Excellent structural layout, massive power backup, and top-tier corporate maintenance services.",
-    image: "M"
-  },
-  {
-    name: "Rajesh Panchal",
-    role: "VP, TechNashik Solutions",
-    text: "As an NRI, I was extremely concerned about legal clearances and title deeds. Swabhagya's team provided full transparency, sending weekly RERA updates. Truly professional.",
-    image: "R"
-  },
-  {
-    name: "Suhas Gadkari",
-    role: "Retd. Commissioner",
-    text: "We chose Swabhagya Elite because of its open air ventilation, Vastu compliance, and peaceful landscape. The management behaves like family. Highly recommended.",
     image: "S"
   },
   {
-    name: "Devendra & Pooja Patil",
-    role: "Entrepreneurs",
-    text: "We are eagerly waiting for Swabhagya Royal. The scale of the model, the layout of the luxury clubhouse, and the prime location make it Nashik's ultimate address.",
-    image: "D"
+    name: "Shalini Gaikwad",
+    role: "MD, Gaikwad Logistics",
+    text: "Swabhagya Corporate Hub has been the perfect choice for our central office. Excellent structural layout, massive power backup, and top-tier corporate maintenance services.",
+    image: "S"
   },
   {
-    name: "Professor Vinayak Deshpande",
-    role: "Academic Dean",
-    text: "I appreciate the structural resilience they build. MIVAN engineering ensures no leaks and robust thermal comfort, making it a stellar long-term investment.",
+    name: "Milind Pathak",
+    role: "VP, TechNashik Solutions",
+    text: "As an NRI, I was extremely concernced about legal clearances and title deeds. Swabhagya's team provided full transparency, sending weekly RERA updates. Truly professional.",
+    image: "M"
+  },
+  {
+    name: "Vasant Kulkarni",
+    role: "Retd. Commissioner",
+    text: "We chose Swabhagya Elite because of its open air ventilation, Vastu compliance, and peaceful landscape. The management behaves like family. Highly recommended.",
     image: "V"
   },
   {
-    name: "Karan Johar",
+    name: "Ajay & Sneha More",
+    role: "Entrepreneurs",
+    text: "We are eagerly waiting for Swabhagya Royal. The scale of the model, the layout of the luxury clubhouse, and the prime location make it Nashik's ultimate address.",
+    image: "A"
+  },
+  {
+    name: "Prof. Ramesh Sawant",
+    role: "Academic Dean",
+    text: "I appreciate the structural resilience they build. MIVAN engineering ensures no leaks and robust thermal comfort, making it a stellar long-term investment.",
+    image: "R"
+  },
+  {
+    name: "Kishore Patel",
     role: "Retail Partner",
     text: "Managing a showroom inside a Swabhagya commercial complex is excellent. The double-glazed glass facade draws massive footfall and lowers cooling expenses.",
     image: "K"
   },
   {
-    name: "Anjali Mehta",
+    name: "Tanvi Deshpande",
     role: "Interior Architect",
     text: "I have worked inside many buildings, but Swabhagya's core layout allows for beautiful customized interior design. Spacing and column positions are engineered intelligently.",
-    image: "A"
+    image: "T"
   },
   {
-    name: "Harish Rawat",
-    role: "Director, Rawat Agro Industries",
+    name: "Sanjay Bhave",
+    role: "Director, Bhave Agro Industries",
     text: "For our agricultural trading headquarters, Swabhagya Signature offers unmatched highway access and highly organized multi-level underground parking grids.",
-    image: "H"
+    image: "S"
   },
   {
-    name: "Sunita Wagh",
+    name: "Nandini Shinde",
     role: "Homeowner",
     text: "The security systems at Swabhagya Elite give my family absolute peace of mind. Biometric entries, high-definition intercom, and vigilant guards.",
-    image: "S"
+    image: "N"
   }
 ];
 
@@ -573,6 +573,14 @@ export const FAQS = [
   {
     question: "Why should I invest in real estate in Nashik?",
     answer: "Nashik is experiencing massive industrial and logistical growth due to the Samruddhi Expressway and Nashik-Pune Semi-High-Speed Rail projects. With clean air, pleasant climate, and expanding IT parks, property valuations are rising steadily, ensuring great rental yields and capital gains."
+  },
+  {
+    question: "Do you assist in renting or leasing out properties purchased from you?",
+    answer: "Yes, Saubhagya Reality provides an exclusive Rental & Leasing Assistance program. For residential buyers, we help locate verified tenants, and for commercial office/showroom owners, our corporate relations team matches you with multinational brands looking for premium setups in Nashik, ensuring high rental yields."
+  },
+  {
+    question: "What financing facilities and loan support do you offer?",
+    answer: "We have an in-house Financial Advisory desk that works directly with leading nationalized and private banks (including SBI, HDFC, ICICI, LIC, and Axis). We help you prepare documentation, verify eligibility, secure competitive interest rates, and design construction-linked payment schedules tailored to your financial goals."
   },
   {
     question: "How can I book a site visit to one of the projects?",

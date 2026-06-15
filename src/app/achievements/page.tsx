@@ -62,7 +62,7 @@ export default function AchievementsPage() {
       year: "2024",
       stat: "Possession 3 Months Ahead of Schedule",
       desc: "Delivered ultra-premium 4 BHK residences utilizing monolithic aluminum MIVAN concrete casting. Secured Occupancy Certificate (OC) with zero compliance audits pending.",
-      image: "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&q=80&w=800",
+      image: "/images/project_royal_1.png",
       highlights: ["MIVAN Monolithic casting", "Seismic Zone III compliance", "100% solar common grid"],
       blueprint: {
         rera: "P51600045892",
@@ -80,7 +80,7 @@ export default function AchievementsPage() {
       year: "2023",
       stat: "100% Commercial Occupancy in 6 Months",
       desc: "Delivered central Nashik's premier business plaza with a double-glazed energy saving facade layout and fiber-optic backbone. Now hosting leading banks and MNC offices.",
-      image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&q=80&w=800",
+      image: "/images/project_signature_1.png",
       highlights: ["VRF high-efficiency cooling", "Unitized double-glazed facade", "Four levels of parking"],
       blueprint: {
         rera: "P51600022648",
@@ -98,7 +98,7 @@ export default function AchievementsPage() {
       year: "2020",
       stat: "380+ Homeowners Handed Over Successfully",
       desc: "Completed Gangapur Road's most popular family estate with central parks, kids' sanctuaries, and rain-water harvesting. Handover completed within the RERA deadline.",
-      image: "https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?auto=format&fit=crop&q=80&w=800",
+      image: "/images/project_imperial_1.png",
       highlights: ["CREDAI compliant handover", "Rainwater harvesting wells", "Complete RFID gated security"],
       blueprint: {
         rera: "P51600012543",
@@ -140,19 +140,19 @@ export default function AchievementsPage() {
   const testimonials = [
     {
       quote: "Absolute structural and legal integrity. Saubhagya Reality was fully transparent about land title clearances from Day 1. The construction quality was exceptional, and we received the keys exactly 3 months ahead of the promised MahaRERA deadline.",
-      author: "Vikrant Shinde",
+      author: "Aditya Deshmukh",
       role: "Luxury 4 BHK Owner, Saubhagya Royal",
       rating: 5
     },
     {
       quote: "As a commercial tenant, timeline is money. Saubhagya Corporate Hub was handed over fully operational with premium double-glazed facades and dual-grid power infrastructures. The layout plans allowed for completely column-free modular offices.",
-      author: "Ananya Deshpande",
+      author: "Anagha Patwardhan",
       role: "VP Operations, Nationalized Banking Corporate Office",
       rating: 5
     },
     {
-      quote: "Our experience moving into Saubhagya Imperial was incredibly smooth. Nisha Kulkarni and the CRM team handled our documentation, electricity transitions, and housing society formation with total transparency and promptness.",
-      author: "Dr. Kedar Phadke",
+      quote: "Our experience moving into Saubhagya Imperial was incredibly smooth. Nisha Gadkari and the CRM team handled our documentation, electricity transitions, and housing society formation with total transparency and promptness.",
+      author: "Dr. Rohit Sawant",
       role: "Homeowner, Saubhagya Imperial",
       rating: 5
     }
@@ -200,7 +200,7 @@ export default function AchievementsPage() {
         <div className="absolute inset-0 z-0 opacity-95">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=1200"
+            src="/images/hero_estate_layout.png"
             alt="Real estate developments and achievements"
             className="w-full h-full object-cover"
           />
@@ -791,7 +791,7 @@ export default function AchievementsPage() {
                   Book Site Inspection
                 </Link>
                 <a
-                  href="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&q=80&w=1200"
+                  href="/images/corporate_office.png"
                   download="Saubhagya_Quality_Standards.png"
                   className="inline-flex items-center gap-2 px-6 py-3.5 border border-slate-350 text-slate-750 hover:bg-slate-50 text-xs font-bold uppercase tracking-wider rounded-lg bg-white shadow-sm font-semibold"
                 >

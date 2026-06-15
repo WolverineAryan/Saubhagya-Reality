@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowRight, MapPin, Sparkles, Building, Phone, Calendar, ArrowUpRight, Download, ShieldCheck, CheckCircle2, Images, Calculator, Landmark } from "lucide-react";
+import { ArrowRight, MapPin, Sparkles, Building, Phone, Calendar, ArrowUpRight, Download, ShieldCheck, CheckCircle2, Images, Calculator, Landmark, Coins, Key, FileText } from "lucide-react";
 import Link from "next/link";
 import { MOCK_PROJECTS, STATS } from "@/data/mockData";
 import ProjectModal, { Project } from "@/components/ProjectModal";
@@ -77,28 +77,28 @@ export default function HomePage() {
   const [activeHotspotTab, setActiveHotspotTab] = useState<"connectivity" | "education" | "medical" | "lifestyle">("connectivity");
   const hotspotData = {
     connectivity: [
-      { landmark: "Mumbai-Agra Highway (NH3)", distance: "1.2 km", time: "3 mins", note: "Immediate exit to Nashik's main logistics and commute lifeline.", image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=800" },
-      { landmark: "Nashik Road Railway Station", distance: "8.5 km", time: "15 mins", note: "Connects directly to Mumbai CSMT and central railway hubs.", image: "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&q=80&w=800" },
-      { landmark: "Ozar Airport (Nashik)", distance: "21.0 km", time: "30 mins", note: "Domestic flights linking to major industrial cities.", image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=800" },
-      { landmark: "Dwarka Circle", distance: "4.8 km", time: "10 mins", note: "Nashik's central arterial junction linking Pune and Agra highways.", image: "https://images.unsplash.com/photo-1506012787146-f92b2d7d6d96?auto=format&fit=crop&q=80&w=800" }
+      { landmark: "Mumbai-Agra Highway (NH3)", distance: "1.2 km", time: "3 mins", note: "Immediate exit to Nashik's main logistics and commute lifeline.", image: "/images/image7.jpg" },
+      { landmark: "Nashik Road Railway Station", distance: "8.5 km", time: "15 mins", note: "Connects directly to Mumbai CSMT and central railway hubs.", image: "/images/image8.jpg" },
+      { landmark: "Ozar Airport (Nashik)", distance: "21.0 km", time: "30 mins", note: "Domestic flights linking to major industrial cities.", image: "/images/image1.png" },
+      { landmark: "Dwarka Circle", distance: "4.8 km", time: "10 mins", note: "Nashik's central arterial junction linking Pune and Agra highways.", image: "/images/image2.png" }
     ],
     education: [
-      { landmark: "BYK College of Commerce", distance: "0.5 km", time: "2 mins", note: "Nashik's premium business and academic institute on College Road.", image: "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&q=80&w=800" },
-      { landmark: "KBT College of Engineering", distance: "1.8 km", time: "5 mins", note: "Leading science & technology education center.", image: "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?auto=format&fit=crop&q=80&w=800" },
-      { landmark: "Symbiosis School", distance: "3.5 km", time: "8 mins", note: "Highly recognized international schooling campus.", image: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800" },
-      { landmark: "Ashoka Universal School", distance: "4.0 km", time: "10 mins", note: "Premium K-12 education center with elite global standards.", image: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800" }
+      { landmark: "BYK College of Commerce", distance: "0.5 km", time: "2 mins", note: "Nashik's premium business and academic institute on College Road.", image: "/images/image5.jpg" },
+      { landmark: "KBT College of Engineering", distance: "1.8 km", time: "5 mins", note: "Leading science & technology education center.", image: "/images/image6.jpg" },
+      { landmark: "Symbiosis School", distance: "3.5 km", time: "8 mins", note: "Highly recognized international schooling campus.", image: "/images/image7.jpg" },
+      { landmark: "Ashoka Universal School", distance: "4.0 km", time: "10 mins", note: "Premium K-12 education center with elite global standards.", image: "/images/image8.jpg" }
     ],
     medical: [
-      { landmark: "Ashoka Medicover Hospital", distance: "2.2 km", time: "6 mins", note: "Nashik's largest multi-specialty tertiary care hospital.", image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800" },
-      { landmark: "Six Sigma Hospital", distance: "1.5 km", time: "4 mins", note: "Advanced trauma, cardiac, and pediatric emergency center.", image: "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&q=80&w=800" },
-      { landmark: "Sahyadri Super Speciality Hospital", distance: "3.0 km", time: "8 mins", note: "State-of-the-art neurological and critical care center.", image: "https://images.unsplash.com/photo-1586773860418-d37222d8fce8?auto=format&fit=crop&q=80&w=800" },
-      { landmark: "Apollo Clinic", distance: "0.8 km", time: "2 mins", note: "Local primary diagnostics and specialist consultation clinic.", image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=800" }
+      { landmark: "Ashoka Medicover Hospital", distance: "2.2 km", time: "6 mins", note: "Nashik's largest multi-specialty tertiary care hospital.", image: "/images/project_royal_1.png" },
+      { landmark: "Six Sigma Hospital", distance: "1.5 km", time: "4 mins", note: "Advanced trauma, cardiac, and pediatric emergency center.", image: "/images/project_signature_1.png" },
+      { landmark: "Sahyadri Super Speciality Hospital", distance: "3.0 km", time: "8 mins", note: "State-of-the-art neurological and critical care center.", image: "/images/project_imperial_1.png" },
+      { landmark: "Apollo Clinic", distance: "0.8 km", time: "2 mins", note: "Local primary diagnostics and specialist consultation clinic.", image: "/images/project_corporate_hub_1.png" }
     ],
     lifestyle: [
-      { landmark: "Pinnacle Mall", distance: "2.5 km", time: "7 mins", note: "Prime shopping destination with global retail brands.", image: "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&q=80&w=800" },
-      { landmark: "City Centre Mall", distance: "3.8 km", time: "10 mins", note: "Nashik's largest entertainment, multiplex, and dining hub.", image: "https://images.unsplash.com/photo-1485518882345-15568b017f96?auto=format&fit=crop&q=80&w=800" },
-      { landmark: "College Road Cafe Strip", distance: "0.2 km", time: "1 min", note: "Vibrant high-street dining, fashion outlets, and social spots.", image: "https://images.unsplash.com/photo-1554469384-e58fac16e23a?auto=format&fit=crop&q=80&w=800" },
-      { landmark: "Golf Club Ground", distance: "1.9 km", time: "5 mins", note: "Nashik's premier sports club and sprawling green lung space.", image: "https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?auto=format&fit=crop&q=80&w=800" }
+      { landmark: "Pinnacle Mall", distance: "2.5 km", time: "7 mins", note: "Prime shopping destination with global retail brands.", image: "/images/project_elite_1.png" },
+      { landmark: "City Centre Mall", distance: "3.8 km", time: "10 mins", note: "Nashik's largest entertainment, multiplex, and dining hub.", image: "/images/project_aurum_1.png" },
+      { landmark: "College Road Cafe Strip", distance: "0.2 km", time: "1 min", note: "Vibrant high-street dining, fashion outlets, and social spots.", image: "/images/project_heights_1.png" },
+      { landmark: "Golf Club Ground", distance: "1.9 km", time: "5 mins", note: "Nashik's premier sports club and sprawling green lung space.", image: "/images/project_villas_1.png" }
     ]
   };
 
@@ -110,28 +110,28 @@ export default function HomePage() {
     {
       name: "Saubhagya Royal",
       location: "College Road, Nashik",
-      image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=1200",
+      image: "/images/hero_estate_heights.png",
       tagline: "Ultra-luxury 4 BHK residential suites on College Road.",
       project: MOCK_PROJECTS[0],
     },
     {
       name: "Saubhagya Signature",
       location: "Pathardi Phata, Nashik",
-      image: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&q=80&w=1200",
+      image: "/images/hero_estate_commercial.png",
       tagline: "Grade-A office spaces & retail galleries on Mumbai-Agra Highway.",
       project: MOCK_PROJECTS[1],
     },
     {
       name: "Saubhagya Imperial",
       location: "Gangapur Road, Nashik",
-      image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=1200",
+      image: "/images/hero_estate_layout.png",
       tagline: "Premium ready-to-move 3 BHK gated community.",
       project: MOCK_PROJECTS[2],
     },
     {
       name: "Saubhagya Corporate Hub",
       location: "Mumbai Naka, Nashik",
-      image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1200",
+      image: "/images/corporate_office.png",
       tagline: "Central commercial complex hosting national institutions.",
       project: MOCK_PROJECTS[3],
     }
@@ -274,7 +274,7 @@ export default function HomePage() {
                   Discover Our Leadership Journey
                 </Link>
                 <a
-                  href="https://images.unsplash.com/photo-1581094288338-2314dddb7ecc?auto=format&fit=crop&q=80&w=1200"
+                  href="/images/about_story.png"
                   download="Saubhagya_Corporate_Brochure.png"
                   className="inline-flex items-center gap-2 px-5 py-3 border border-slate-300 text-slate-700 hover:bg-slate-100 font-bold text-xs uppercase tracking-wider rounded-lg bg-white shadow-sm font-semibold"
                 >
@@ -295,7 +295,7 @@ export default function HomePage() {
               <div className="relative rounded-2xl overflow-hidden shadow-xl border-4 border-white h-[400px] group bg-slate-200">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&q=80&w=800"
+                  src="/images/office_workspace.png"
                   alt="Saubhagya Corporate Office"
                   className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700"
                 />
@@ -329,6 +329,114 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 2.5 REAL ESTATE ECOSYSTEM & SERVICES */}
+      <section className="py-20 bg-white border-b border-slate-200/50 relative overflow-hidden">
+        {/* Decorative background gradients */}
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-accent/5 rounded-full blur-[120px] pointer-events-none" />
+        
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+            className="text-center max-w-2xl mx-auto mb-16 space-y-3"
+          >
+            <span className="text-xs font-bold uppercase tracking-widest text-brand-accent">
+              Our Complete Ecosystem
+            </span>
+            <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-brand-primary">
+              All Real Estate Facilities Under One Roof
+            </h2>
+            <p className="text-slate-500 text-sm sm:text-base font-light">
+              From engineering and construction to direct financial assistance and property leasing, we manage the entire asset lifecycle.
+            </p>
+          </motion.div>
+
+          <motion.div
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
+          >
+            {[
+              {
+                title: "Building & Development",
+                tag: "Premium Quality Construction",
+                desc: "We construct landmark residential towers and Grade-A commercial spaces using advanced monolithic MIVAN formwork and seismic-resilient designs.",
+                features: ["Monolithic casting", "Zero masonry joints", "Vastu-compliant layouts"],
+                icon: Building,
+                color: "from-amber-500/10 to-amber-600/5",
+              },
+              {
+                title: "Financing & Loans",
+                tag: "Direct Banking Approvals",
+                desc: "Simplify your home buying process. We have direct tie-ups with SBI, HDFC, ICICI, LIC, and Axis to expedite loan files and offer construction-linked payment plans.",
+                features: ["Pre-approved banking tie-ups", "Direct documentation support", "Tailored interest packages"],
+                icon: Coins,
+                color: "from-emerald-500/10 to-emerald-600/5",
+              },
+              {
+                title: "Rental & Leasing",
+                tag: "High-Yield Property Management",
+                desc: "Optimize your investment returns. Our leasing team matches commercial spaces with global retail brands and handles residential tenant placement.",
+                features: ["Corporate space leasing", "Residential tenant screening", "Post-handover maintenance"],
+                icon: Key,
+                color: "from-indigo-500/10 to-indigo-600/5",
+              },
+              {
+                title: "Real Estate Handovers",
+                tag: "Legal Handovers & Design Care",
+                desc: "Get end-to-end guidance including verified 30-year litigation-free search titles, smooth RERA handovers, and customized interior planning slots.",
+                features: ["Litigation-free titles", "RERA documentation updates", "Bespoke interior planning"],
+                icon: FileText,
+                color: "from-slate-500/10 to-slate-600/5",
+              },
+            ].map((service, idx) => {
+              const IconComponent = service.icon;
+              return (
+                <motion.div
+                  key={idx}
+                  variants={itemVariants}
+                  whileHover={{ y: -6, scale: 1.01 }}
+                  className="bg-white rounded-3xl border border-slate-200/80 p-8 shadow-sm hover:shadow-xl hover:border-brand-accent/30 transition-all duration-350 flex flex-col justify-between group relative overflow-hidden"
+                >
+                  {/* Subtle hover background highlight gradient */}
+                  <div className={`absolute inset-0 bg-gradient-to-br ${service.color} opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10`} />
+
+                  <div className="space-y-6">
+                    <div className="w-12 h-12 rounded-2xl bg-slate-50 text-slate-800 flex items-center justify-center border border-slate-200 group-hover:bg-brand-primary group-hover:text-brand-accent group-hover:border-brand-primary transition-all duration-300 shadow-sm">
+                      <IconComponent className="h-6 w-6" />
+                    </div>
+                    <div className="space-y-2">
+                      <span className="text-[10px] font-extrabold uppercase tracking-widest text-brand-accent">
+                        {service.tag}
+                      </span>
+                      <h4 className="font-display font-extrabold text-lg sm:text-xl text-brand-primary">
+                        {service.title}
+                      </h4>
+                      <p className="text-slate-500 text-xs sm:text-sm leading-relaxed font-light">
+                        {service.desc}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="border-t border-slate-100 pt-5 mt-6 space-y-2">
+                    {service.features.map((feature, fIdx) => (
+                      <div key={fIdx} className="flex gap-2 items-center text-xs text-slate-700">
+                        <CheckCircle2 className="h-4 w-4 text-brand-accent shrink-0" />
+                        <span className="font-medium">{feature}</span>
+                      </div>
+                    ))}
+                  </div>
+                </motion.div>
+              );
+            })}
+          </motion.div>
+        </div>
+      </section>
+
       {/* 3. STRUCTURAL QUALITY & CONSTRUCTION STANDARDS SECTION */}
       <section className="bg-[#faf8f5] py-16 border-b border-slate-200/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -344,7 +452,7 @@ export default function HomePage() {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80&w=1200"
+                src="/images/lobby_grand.png"
                 alt="Engineering layouts & MIVAN construction"
                 className="w-full h-full object-cover"
               />
@@ -452,113 +560,12 @@ export default function HomePage() {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="https://images.unsplash.com/photo-1535732820275-9ffd998cac22?auto=format&fit=crop&q=80&w=1200"
+                src="/images/bedroom_luxury.png"
                 alt="Nashik real estate development"
                 className="w-full h-full object-cover"
               />
             </motion.div>
 
-          </div>
-        </div>
-      </section>
-
-      {/* 5. NEIGHBORHOOD HOTSPOT & DISTANCE ANALYZER */}
-      <section className="py-16 bg-[#faf8f5] border-b border-slate-200/50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <span className="text-xs font-bold uppercase tracking-widest text-brand-accent">
-              Premium Location Advancements
-            </span>
-            <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-brand-primary">
-              Nashik Neighborhood Hotspot Analyzer
-            </h2>
-            <p className="text-slate-500 text-sm font-light">
-              Nashik is expanding rapidly. Select a category below to view critical landmarks, precise travel times, and distance audits from our flagship developments.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-            {/* Left selector tabs */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-              className="lg:col-span-4 flex flex-col gap-3"
-            >
-              {(["connectivity", "education", "medical", "lifestyle"] as const).map((tab) => (
-                <button
-                  key={tab}
-                  onClick={() => setActiveHotspotTab(tab)}
-                  className={`w-full px-6 py-4 rounded-xl text-left border font-display font-bold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-between transition-all duration-300 ${
-                    activeHotspotTab === tab
-                      ? "border-brand-accent bg-slate-900 text-white shadow-lg"
-                      : "border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100 hover:border-slate-350"
-                  }`}
-                >
-                  <span className="capitalize">{tab} Node</span>
-                  <ArrowRight className={`h-4 w-4 transition-transform ${activeHotspotTab === tab ? "translate-x-1 text-brand-accent" : "text-slate-400"}`} />
-                </button>
-              ))}
-            </motion.div>
-
-            {/* Right details grid */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-              className="lg:col-span-8 bg-slate-100/50 border border-slate-200 p-6 sm:p-8 rounded-3xl shadow-md min-h-[520px]"
-            >
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <AnimatePresence mode="wait">
-                  <motion.div
-                    key={activeHotspotTab}
-                    initial={{ opacity: 0, y: 15 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -15 }}
-                    transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-                    className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 col-span-2"
-                  >
-                    {hotspotData[activeHotspotTab].map((item) => (
-                      <div
-                        key={item.landmark}
-                        className="group overflow-hidden bg-white border border-slate-200 rounded-2xl flex flex-col justify-between shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1"
-                      >
-                        {/* Image wrapper */}
-                        <div className="w-full h-44 overflow-hidden bg-slate-100 relative">
-                          {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img
-                            src={item.image}
-                            alt={item.landmark}
-                            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                          />
-                        </div>
-                        <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
-                          <div className="space-y-2">
-                            <div className="flex justify-between items-start gap-2">
-                              <h4 className="font-display font-extrabold text-base text-brand-primary leading-tight group-hover:text-brand-accent transition-colors">
-                                {item.landmark}
-                              </h4>
-                              <span className="shrink-0 text-xs font-extrabold uppercase bg-amber-50 text-brand-accent px-2.5 py-1 rounded-md border border-brand-accent/20">
-                                {item.distance}
-                              </span>
-                            </div>
-                            <p className="text-slate-500 text-xs font-light leading-relaxed">
-                              {item.note}
-                            </p>
-                          </div>
-                          <div className="flex items-center gap-1.5 text-xs text-brand-primary font-semibold border-t border-slate-100 pt-3">
-                            <span className="w-2 h-2 rounded-full bg-brand-accent animate-pulse" />
-                            <span>Est. Driving Time: {item.time}</span>
-                          </div>
-                        </div>
-                      </div>
-                    ))}
-                  </motion.div>
-                </AnimatePresence>
-              </div>
-            </motion.div>
           </div>
         </div>
       </section>
@@ -683,7 +690,7 @@ export default function HomePage() {
             </div>
             <div className="flex gap-3">
               <a
-                href="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&q=80&w=1200"
+                href="/images/living_room_modern.png"
                 download="Saubhagya_Portfolio.png"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-slate-300 text-slate-700 hover:bg-slate-100 text-xs font-bold uppercase tracking-wider bg-white shadow-sm font-semibold"
               >
@@ -828,10 +835,10 @@ export default function HomePage() {
           {/* Masonry-Style Image Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { path: "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&q=80&w=1200", label: "Residential Heights", desc: "Monolithic structures" },
-              { path: "https://images.unsplash.com/photo-1602941525421-8f8b81d3edbb?auto=format&fit=crop&q=80&w=1200", label: "Luxury Villas", desc: "Private green sanctuaries" },
-              { path: "https://images.unsplash.com/photo-1504297050568-910d24c426d3?auto=format&fit=crop&q=80&w=1200", label: "Corporate Hubs", desc: "Grade-A office networks" },
-              { path: "https://images.unsplash.com/photo-1531834685032-c34bf0d843db?auto=format&fit=crop&q=80&w=1200", label: "Structural Frameworks", desc: "Precision CAD configurations" }
+              { path: "/images/hero_estate_heights.png", label: "Residential Heights", desc: "Monolithic structures" },
+              { path: "/images/hero_estate_villas.png", label: "Luxury Villas", desc: "Private green sanctuaries" },
+              { path: "/images/hero_estate_commercial.png", label: "Corporate Hubs", desc: "Grade-A office networks" },
+              { path: "/images/hero_estate_layout.png", label: "Structural Frameworks", desc: "Precision CAD configurations" }
             ].map((img, idx) => (
               <motion.div
                 key={idx}

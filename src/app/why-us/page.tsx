@@ -2,35 +2,35 @@
 
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ShieldCheck, FlameKindling, Landmark, Award, Star, MessageSquareQuote, Check, Download, CalendarCheck, ArrowRight } from "lucide-react";
+import { ShieldCheck, FlameKindling, Landmark, Award, Star, MessageSquareQuote, Check, Download, CalendarCheck, ArrowRight, Coins, Key } from "lucide-react";
 import { TESTIMONIALS } from "@/data/mockData";
 import Link from "next/link";
 
 export default function WhyUsPage() {
   const featuredStudies = [
     {
-      name: "Vikrant Shinde",
+      name: "Aditya Deshmukh",
       role: "Luxury 4 BHK Suite Owner, Saubhagya Royal",
       text: "Absolute structural and legal integrity. Saubhagya Reality was fully transparent about land title clearances from Day 1. The construction quality was exceptional, and we received the keys exactly 3 months ahead of the promised MahaRERA deadline.",
-      initials: "VS"
+      initials: "AD"
     },
     {
-      name: "Dr. Aniruddha Kulkarni",
+      name: "Dr. Sandeep Joshi",
       role: "Senior Cardiologist, Swabhagya Imperial",
       text: "Buying my home at Swabhagya Imperial was the smoothest process. The construction quality is phenomenal, and they kept every promise regarding the garden amenities, structural safety audits, and timely possession.",
-      initials: "AK"
+      initials: "SJ"
     },
     {
-      name: "Meenakshi Shinde",
-      role: "MD, Shinde Logistics (Swabhagya Corporate Hub)",
+      name: "Shalini Gaikwad",
+      role: "MD, Gaikwad Logistics (Swabhagya Corporate Hub)",
       text: "Swabhagya Corporate Hub has been the perfect choice for our central office. Excellent structural layout, massive power backup, VRF high-efficiency cooling layouts, and top-tier corporate maintenance services.",
-      initials: "MS"
+      initials: "SG"
     },
     {
-      name: "Rajesh Panchal",
+      name: "Milind Pathak",
       role: "VP, TechNashik Solutions (Swabhagya Signature)",
       text: "As an NRI, I was extremely concerned about legal clearances and title deeds. Swabhagya's team provided full transparency, sending weekly RERA updates and clear-title report verification. Truly professional developer.",
-      initials: "RP"
+      initials: "MP"
     }
   ];
 
@@ -70,6 +70,16 @@ export default function WhyUsPage() {
       icon: Landmark,
     },
     {
+      title: "Pre-Approved Direct Financing",
+      desc: "Direct banking pre-approvals with SBI, HDFC, ICICI, LIC, and Axis. Our in-house financial desk coordinates paperwork, loans, and structured payments.",
+      icon: Coins,
+    },
+    {
+      title: "Corporate Leasing & Rentals",
+      desc: "Comprehensive leasing assistance for commercial Grade-A workspaces, retail showroom portfolios, and residential tenant placement systems.",
+      icon: Key,
+    },
+    {
       title: "Timely RERA Possessions",
       desc: "We prioritize construction timelines. Our customer relationship team sends monthly progress logs, ensuring you get keys on or before the committed RERA date.",
       icon: Award,
@@ -86,73 +96,73 @@ export default function WhyUsPage() {
       company: "TechNashik Solutions",
       estate: "Saubhagya Signature, West Wing",
       congrats: "Congratulations on scaling to a 500+ seat digital delivery hub!",
-      image: "https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&q=80&w=800"
+      image: "/images/office_workspace.png"
     },
     {
       company: "HDFC Corporate Center",
       estate: "Saubhagya Heights, Ground Floor",
       congrats: "Inaugurating Nashik's premier private wealth branch. Great success ahead!",
-      image: "https://images.unsplash.com/photo-1579532561806-a5ebe560ff3c?auto=format&fit=crop&q=80&w=800"
+      image: "/images/corporate_office.png"
     },
     {
       company: "Panchal Engineering Ltd",
       estate: "Saubhagya Corporate Hub, Block A",
       congrats: "Wishing success to your advanced research and casting design teams!",
-      image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=800"
+      image: "/images/about_story.png"
     },
     {
       company: "Symbiosis Learning Hub",
       estate: "Saubhagya Royal Annex",
       congrats: "Proud to host your digital learning lounge and research hub!",
-      image: "https://images.unsplash.com/photo-1517502884422-41eaaced0168?auto=format&fit=crop&q=80&w=800"
+      image: "/images/lobby_grand.png"
     },
     {
       company: "Mahindra Logistics HQ",
       estate: "Saubhagya Signature, Suite 501",
       congrats: "Congratulations on establishing your smart supply chain operations center!",
-      image: "https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?auto=format&fit=crop&q=80&w=800"
+      image: "/images/project_signature_1.png"
     },
     {
       company: "Kirloskar Power Systems",
       estate: "Swabhagya Imperial, Block B",
       congrats: "Proud partners in hosting your sustainable energy laboratory!",
-      image: "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=800"
+      image: "/images/project_business_park_1.png"
     },
     {
       company: "ICICI Lombard Wealth",
       estate: "Saubhagya Corporate Hub, Suite 305",
       congrats: "Wishing great success to the regional financial team in their new workspace!",
-      image: "https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?auto=format&fit=crop&q=80&w=800"
+      image: "/images/office_workspace.png"
     },
     {
       company: "Atlas Copco India",
       estate: "Saubhagya Signature, East Wing",
       congrats: "Congratulations on launching your state-of-the-art regional sales HQ!",
-      image: "https://images.unsplash.com/photo-1572021335469-31706a17aaef?auto=format&fit=crop&q=80&w=800"
+      image: "/images/corporate_office.png"
     },
     {
       company: "Cognizant Tech Center",
       estate: "Saubhagya Corporate Hub, Floor 4",
       congrats: "Partners in progress. Proud to host Nashik's biggest software hub!",
-      image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800"
+      image: "/images/about_story.png"
     },
     {
       company: "TATA Motors Finance",
       estate: "Saubhagya Heights, 2nd Floor",
       congrats: "Celebrating the grand opening of your commercial auto leasing center!",
-      image: "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&q=80&w=800"
+      image: "/images/lobby_grand.png"
     },
     {
       company: "Tata Motors R&D",
       estate: "Saubhagya Heights, Annex Plaza",
       congrats: "Inaugurating your engineering research hub. Keep innovating!",
-      image: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&q=80&w=800"
+      image: "/images/project_signature_1.png"
     },
     {
       company: "Bosch India Sales Office",
       estate: "Saubhagya Corporate Hub, Suite 102",
       congrats: "Proud to host Bosch's premium regional automotive sales team!",
-      image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=800"
+      image: "/images/project_business_park_1.png"
     }
   ];
 
@@ -163,7 +173,7 @@ export default function WhyUsPage() {
         <div className="absolute inset-0 z-0 opacity-95">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&q=80&w=1200"
+            src="/images/hero_estate_villas.png"
             alt="Saubhagya luxury build"
             className="w-full h-full object-cover"
           />
@@ -317,7 +327,7 @@ export default function WhyUsPage() {
                   Book Site Visit (Book Now)
                 </Link>
                 <a
-                  href="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&q=80&w=1200"
+                  href="/images/hero_estate_villas.png"
                   download="Saubhagya_Valuation_Model.png"
                   className="inline-flex items-center gap-2 px-5 py-3 border border-slate-350 text-slate-700 hover:bg-slate-100 text-xs font-bold uppercase tracking-wider rounded-lg bg-white shadow-sm font-semibold"
                 >
@@ -380,25 +390,25 @@ export default function WhyUsPage() {
               {
                 title: "Monolithic MIVAN Casting",
                 desc: "Advanced aluminum shuttering for joint-free, highly durable, leak-proof and seismic-resistant structures built to last generations.",
-                image: "https://images.unsplash.com/photo-1534080391025-09795d197a5b?auto=format&fit=crop&q=80&w=800",
+                image: "/images/image5.jpg",
                 tag: "Structural Integrity"
               },
               {
                 title: "Eco-Sustainable Utilities",
                 desc: "Centralized solar energy grids, rainwater harvesting borewells, and low-consumption LED lighting decrease operational maintenance fees.",
-                image: "https://images.unsplash.com/photo-1538332576228-eb5b4c4de6f5?auto=format&fit=crop&q=80&w=800",
+                image: "/images/image6.jpg",
                 tag: "Green Efficiency"
               },
               {
                 title: "Legal Title Auditing",
                 desc: "Zero litigation, certified 30-year clear title searches, and full RERA compliance ensure prompt housing approvals from nationalized banks.",
-                image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80&w=800",
+                image: "/images/image7.jpg",
                 tag: "100% Transparency"
               },
               {
                 title: "Elite Gated Amenities",
                 desc: "Thoughtfully designed skydecks, fitness centers, swimming pools, and CCTV-monitored private play sanctuaries for families.",
-                image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=800",
+                image: "/images/image8.jpg",
                 tag: "Lifestyle Design"
               }
             ].map((card, idx) => (
@@ -628,25 +638,25 @@ export default function WhyUsPage() {
               {
                 title: "Co-Design Consultations",
                 desc: "Work alongside our principal architects to finalize layouts, select tile specs, and tailor electrical outlets to your lifestyle before concrete casting begins.",
-                image: "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&q=80&w=800",
+                image: "/images/bedroom_luxury.png",
                 tag: "Collaborative Planning"
               },
               {
                 title: "Virtual NRI Advisory",
                 desc: "Our overseas buyers track site milestones via weekly high-definition drone progress videos, live video tours, and verified digital legal files.",
-                image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800",
+                image: "/images/living_room_modern.png",
                 tag: "Global Support"
               },
               {
                 title: "Pre-Possession Walks",
                 desc: "Walk through your finished home alongside our engineering and plumbing supervisors to execute a 150-point comprehensive joint clearance checklist.",
-                image: "https://images.unsplash.com/photo-1574169208507-84376144848b?auto=format&fit=crop&q=80&w=800",
+                image: "/images/kitchen_modular.png",
                 tag: "Joint Audit"
               },
               {
                 title: "Possession Handover",
                 desc: "A moment of shared joy. We hand over your keys with a certified 30-year clear title search report, construction manuals, and welcoming society kits.",
-                image: "https://images.unsplash.com/photo-1516880711640-ef7db81be3e1?auto=format&fit=crop&q=80&w=800",
+                image: "/images/pool_sky.png",
                 tag: "Lifetime Key Handover"
               }
             ].map((item, idx) => (

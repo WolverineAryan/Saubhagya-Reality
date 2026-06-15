@@ -24,7 +24,7 @@ export default function FAQPage() {
         <div className="absolute inset-0 z-0 opacity-95">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=800"
+            src="/images/about_story.png"
             alt="Corporate meeting room"
             className="w-full h-full object-cover"
           />
@@ -210,7 +210,7 @@ export default function FAQPage() {
               Write To Advisors
             </Link>
             <a
-              href="https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&q=80&w=1200"
+              href="/images/hero_estate_layout.png"
               download="Swabhagya_FAQ_Dossier.png"
               className="inline-flex items-center gap-2 px-6 py-3 border border-slate-300 text-slate-700 hover:bg-slate-100 text-xs font-bold uppercase tracking-wider rounded-lg bg-white shadow-sm font-semibold"
             >
